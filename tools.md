@@ -311,6 +311,7 @@ You can use it as a reference to explore and learn about the tools that are wide
 
 - [Airbyte](https://github.com/airbytehq/airbyte) - An open-source ETL/ELT platform that helps you replicate your data in your warehouses, lakes, and databases.
 - [dlt](https://github.com/dlt-hub/dlt) - A data pipeline framework that is designed to be simple, scalable, and extensible.
+- [ingestr](https://github.com/bruin-data/ingestr) - A CLI tool that copies data between databases, warehouses and SaaS sources with a single command.
 
 ### CDC
 
@@ -373,6 +374,7 @@ You can use it as a reference to explore and learn about the tools that are wide
 - [Prefect](https://github.com/PrefectHQ/prefect) - A new workflow management system, designed for modern infrastructure and powered by the open-source Prefect Core workflow engine.
 - [Dagster](https://github.com/dagster-io/dagster) - A data orchestrator for machine learning, analytics, and ETL.
 - [Mage](https://github.com/mage-ai/mage-ai) - A workflow orchestrator for machine learning and data science.
+- [Bruin](https://github.com/bruin-data/bruin) - A CLI that runs ingestion, SQL and Python transformations, and data quality checks as a single pipeline.
 
 ## Messaging and Streaming Platform
 
